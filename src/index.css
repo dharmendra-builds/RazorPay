@@ -2,6 +2,22 @@
 @tailwind components;
 @tailwind utilities;
 
+html,
+body,
+#root {
+    min-height: 100%;
+    width: 100%;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+img,
+svg {
+    max-width: 100%;
+}
+
 .coreFeature {
     background-size: 100% 100%;
     padding-top: 14rem;
@@ -34,13 +50,13 @@
 
 
 .featureCard:hover .featureCardBox {
-    background-image: url("/assets/features-wave.svg");
+    background-image: url("/Images/features-wave.svg");
     background-repeat: no-repeat;
     background-position: bottom 1rem right;
 }
 
 .featureCard2:hover .featureCardBox {
-    background-image: url("/assets/features2-wave.svg");
+    background-image: url("/Images/features2-wave.svg");
     background-repeat: no-repeat;
     background-position: bottom 1rem right;
 }

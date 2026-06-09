@@ -50,15 +50,15 @@ const checkListItems = [
 
 function FeatureSection1(){
     return (
-        <section className="relative mt-[100px] overflow-hidden">
-            {/* Dotted images */}
+        <section className="relative mt-16 lg:mt-[100px] overflow-hidden">
+            {/* Dotted images (decorative - desktop only) */}
             <img
                 src="./Images/feature-section1-dottedrows.png"
                 alt=""
                 loading="lazy"
                 width="233"
                 height="167"
-                className="absolute -top-[8rem] left-[10rem] inline-block"
+                className="hidden lg:inline-block absolute -top-[8rem] left-[10rem]"
             />
             <img
                 src="./Images/feature-section1-dottedrows.png"
@@ -66,13 +66,13 @@ function FeatureSection1(){
                 loading="lazy"
                 width="233"
                 height="167"
-                className="absolute top-[3rem] right-0 inline-block rotate-180"
+                className="hidden lg:inline-block absolute top-[3rem] right-0 rotate-180"
             />
 
 
             {/* Main Content */}
 
-            <div className="relative w-full max-w-[1080px] mx-auto pt-4">
+            <div className="relative w-11/12 max-w-[1080px] mx-auto pt-4">
                 {/* Section Heading */}
                 <h2 className="font-mullish text-center text-2xl leading-[1.2] font-extrabold">
                     Accept Payments with RazorPay Suite
@@ -81,24 +81,24 @@ function FeatureSection1(){
             </div>
 
             {/* Feature Box 1 */}
-            <div className="mx-auto max-w-[1080px] min-h-[520px] bg-white flex rounded-md relative p-10 py-12 border">
-                <div className="flex flex-col justify-between w-full">
-                    <h3 className="font-mullish text-[28px] leading-10 font-extrabold max-w-[500px]">
-                        Supercharge your business with the all-powerful{" "} 
+            <div className="w-11/12 mx-auto max-w-[1080px] lg:min-h-[520px] bg-white flex rounded-md relative p-6 sm:p-10 py-10 lg:py-12 border overflow-hidden">
+                <div className="flex flex-col justify-between gap-8 w-full lg:max-w-[55%]">
+                    <h3 className="font-mullish text-2xl lg:text-[28px] leading-9 lg:leading-10 font-extrabold max-w-[500px]">
+                        Supercharge your business with the all-powerful{" "}
                         <span className="text-lightBlue">Payment Gateway</span>
                     </h3>
 
 
                     <ul className="space-y-2">
-                        {checkListItems.map((item,index) =>( 
+                        {checkListItems.map((item,index) =>(
                         <li key={index} className="font-mullish flex items-center space-x-2">
                             <i className="fa-solid fa-check text-greenLight"></i>
                                 <span>{item}</span>
-                            </li>    
+                            </li>
                         ))}
                     </ul>
 
-                    <div className="flex flex-row items-center space-x-4">
+                    <div className="flex flex-row flex-wrap items-center gap-4">
                         <button className="bg-lightBlue w-fit text-white py-[14px] px-[18px] rounded-md font-mullish font-bold hover:bg-lightBlue500 transition-all duration-200">
                             Sign Up Now <i className="fa-solid fa-arrow-right"></i>
                         </button>
@@ -110,10 +110,10 @@ function FeatureSection1(){
                     </div>
                 </div>
 
-                <img src="/Images/payment-suite.png" alt="" className="max-w-[600px] absolute right-0 bottom-0"/>
+                <img src="/Images/payment-suite.png" alt="" className="hidden lg:block w-[52%] max-w-[600px] absolute right-0 bottom-0"/>
             </div>
 
-            <div className="grid grid-cols-3 gap-6 relative w-full max-w-[1080px] mx-auto pt-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 relative w-11/12 max-w-[1080px] mx-auto pt-6">
                 {cards.map((card, index) =>(
                     <FeatureCard key={index} {...card} />
                 ))}

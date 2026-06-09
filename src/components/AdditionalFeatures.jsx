@@ -28,22 +28,22 @@ const features = [
 
 function AdditionalFeature(){
     return (
-        <section className="bg-white relative">
+        <section className="bg-white relative overflow-hidden">
             <div className="relative w-11/12 max-w-[1080px] mx-auto pt-4">
-                <img src="/Images/feature-section1-dottedrows.png"  className="absolute w-[233px] left-[300px] -top-[6rem] z-10" />
-                <img src="/Images/feature-section1-dottedrows.png"  className="absolute w-[233px] -right-[3.5rem] -top-[6rem] z-10" /> 
+                <img src="/Images/feature-section1-dottedrows.png" className="hidden lg:block absolute w-[233px] left-[300px] -top-[6rem] z-10" />
+                <img src="/Images/feature-section1-dottedrows.png" className="hidden lg:block absolute w-[233px] -right-[3.5rem] -top-[6rem] z-10" />
 
-                <div className="w-full grid grid-cols-3 gap-y-10 gap-x-4 relative z-[100]"> 
+                <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-y-10 gap-x-4 relative z-[100]">
                     <div className="relative flex items-center z-0">
-                        <h2 className="text-deepBlueHead font-mullish font-extrabold text-4xl leading-[3.375rem]">New in the <br />
+                        <h2 className="text-deepBlueHead font-mullish font-extrabold text-3xl lg:text-4xl leading-[2.75rem] lg:leading-[3.375rem]">New in the <br />
                             <span className="text-lightBlue500">RazorPay {" "}</span>
                             Product Suite
                         </h2>
                     </div>
 
                     {features.map((feature, index) =>(
-                        <div key={index} className="flex flex-col space-y-3"
-                        className="p-10 bg-[url(/Images/Images/magic-checkout-bg.svg)] bg-no-repeat w-full max-h-[300px] cursor-pointer 
+                        <div key={index}
+                        className="flex flex-col space-y-3 p-8 lg:p-10 bg-[url(/Images/magic-checkout-bg.svg)] bg-no-repeat w-full min-h-[280px] cursor-pointer
                                 hover:scale-105 transition-all duration-200
                                 hover:bg-[url(/Images/magic-checkout-hoverbg.svg)] bg-white">
                             <img src={feature.icon} alt={feature.title} width="48" height="48" className="w-10 h-10 bg-lightBlue500 rounded-full" />
