@@ -29,6 +29,18 @@ function CTA(){
                         bg-white transition-all duration-200">
                         Sign Up <i className="fa-solid fa-arrow-right"></i>
                     </button>
+                    {/* <button
+                    className="py-3 px-4 font-mullish text-lightBlue300 font-bold text-sm
+                        hover:text-lightBlue500 border
+                        bg-white transition-all duration-200">
+                        Sign Up <i className="fa-solid fa-arrow-right"></i>
+                    </button> */}
+                     {/* <button
+                    className="py-3 px-4 font-mullish text-lightBlue300 font-bold text-sm
+                        hover:text-lightBlue500 border
+                        bg-white transition-all duration-200">
+                        Sign Up <i className="fa-solid fa-arrow-right"></i>
+                    </button> */}
                 </div>
 
                 <img src="./Images/ctaImg.svg" alt="CTA images" width="220px" height="282px" className="w-44 sm:w-[220px] mb-8 lg:mb-0" />
