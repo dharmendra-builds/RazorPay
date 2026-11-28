@@ -11,6 +11,8 @@ function CTA(){
             <div className="w-11/12 max-w-[1080px] relative flex flex-col lg:flex-row items-center justify-between gap-8 mx-auto">
                 <div className="my-12 lg:my-16 py-8 lg:py-16 space-y-6 max-w-[600px] text-center lg:text-left">
                     <h2 className="font-mullish font-bold text-2xl text-white">Supercharge your Business with RazorPay</h2>
+                    <h2 className="font-mullish font-bold text-2xl text-white">Supercharge your Business with RazorPay</h2>
+                    <h2 className="font-mullish font-bold text-2xl text-white">Supercharge your Business with RazorPay</h2>
                     <div className="w-6 h-1 bg-greenLight mx-auto lg:mx-0"></div>
                     <p className="font-mullish text-white">Sign up now to experience the future of payments and offer your customers the best checkout experiences</p>
 
